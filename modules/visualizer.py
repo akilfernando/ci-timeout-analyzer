@@ -54,8 +54,8 @@ class DashboardVisualizer:
 
         fig, axs = plt.subplots(2, 2, figsize=(18, 12), dpi=300)
         fig.suptitle(
-            "OSSGameBench Continuous Integration Timeout & Phase Degradation Analysis\n"
-            "Quest Research Group - CI Pipeline Optimization Matrix",
+            "Game Engine Continuous Integration Build Duration & Phase Degradation Analysis\n"
+            "Prototype Simulation (60 Mock Game CI Builds with Phase Decomposition)",
             fontsize=16,
             fontweight="bold",
             y=0.98

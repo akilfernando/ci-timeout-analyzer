@@ -1,9 +1,8 @@
 {
   "meta": {
-    "title": "OSSGameBench CI Pipeline Timeout Analysis",
-    "organization": "Quest Research Group",
-    "benchmark_suite": "OSSGameBench (Godot, OpenMW, Veloren, Thrive)",
-    "analysis_timestamp": "2026-08-22T02:06:36.809131+00:00",
+    "title": "Game Engine CI Pipeline Timeout & Build Phase Analysis",
+    "prototype_type": "Synthetic Build Telemetry Simulation (60 Mock Runs)",
+    "analysis_timestamp": "2026-08-22T06:58:50.686321+00:00",
     "total_runs_analyzed": 60,
     "timeout_threshold_seconds": 1800.0
   },
@@ -28,18 +27,18 @@
   },
   "model_evaluation": {
     "accuracy": 0.9333,
-    "roc_auc": 0.9286,
+    "roc_auc": 0.6786,
     "precision": 0.0,
     "recall": 0.0,
     "f1": 0.0,
-    "duration_mae_sec": 178.28,
+    "duration_mae_sec": 237.48,
     "feature_importances": {
-      "commit_loc_delta": 0.105,
-      "asset_mod_size_mb": 0.5766,
-      "asset_files_modified": 0.1791,
-      "dependency_depth_delta": 0.031,
-      "lto_enabled": 0.0123,
-      "cache_hit_rate": 0.096
+      "commit_loc_delta": 0.0621,
+      "asset_mod_size_mb": 0.4701,
+      "asset_files_modified": 0.3913,
+      "dependency_depth_delta": 0.0,
+      "lto_enabled": 0.0,
+      "cache_hit_rate": 0.0764
     },
     "sample_count": 60,
     "timeout_count": 4
@@ -94,11 +93,11 @@
     {
       "scenario": "Small Bugfix Commit (50 LOC, 0 MB Assets, LTO=On)",
       "prediction": {
-        "timeout_probability": 0.0184,
+        "timeout_probability": 0.0129,
         "heuristic_probability": 0.0042,
-        "ml_probability": 0.03,
-        "predicted_duration_sec": 770.38,
-        "predicted_duration_min": 12.84,
+        "ml_probability": 0.02,
+        "predicted_duration_sec": 806.71,
+        "predicted_duration_min": 13.45,
         "risk_tier": "LOW",
         "is_timeout_predicted": false
       }
@@ -106,11 +105,11 @@
     {
       "scenario": "Major Texture Update (120 LOC, 850 MB Assets, LTO=On)",
       "prediction": {
-        "timeout_probability": 0.3064,
+        "timeout_probability": 0.2514,
         "heuristic_probability": 0.3998,
-        "ml_probability": 0.23,
-        "predicted_duration_sec": 1074.45,
-        "predicted_duration_min": 17.91,
+        "ml_probability": 0.13,
+        "predicted_duration_sec": 1202.55,
+        "predicted_duration_min": 20.04,
         "risk_tier": "MODERATE",
         "is_timeout_predicted": false
       }
@@ -118,11 +117,11 @@
     {
       "scenario": "Massive Level Asset Import (300 LOC, 1750 MB Assets, LTO=On)",
       "prediction": {
-        "timeout_probability": 0.7606,
+        "timeout_probability": 0.8816,
         "heuristic_probability": 0.9935,
-        "ml_probability": 0.57,
-        "predicted_duration_sec": 2721.34,
-        "predicted_duration_min": 45.36,
+        "ml_probability": 0.79,
+        "predicted_duration_sec": 2701.98,
+        "predicted_duration_min": 45.03,
         "risk_tier": "CRITICAL",
         "is_timeout_predicted": true
       }

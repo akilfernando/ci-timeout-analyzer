@@ -1,6 +1,6 @@
 """
 CI Pipeline Timeout Analyzer - Module Initializer
-Quest Research Group / OSSGameBench CI Optimization Suite
+Prototype for game engine CI build log phase extraction, duration regression, and timeout mitigation analysis.
 """
 
 from .jules_log_collector import JulesLogCollector
