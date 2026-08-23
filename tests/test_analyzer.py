@@ -34,7 +34,7 @@ class TestCITimeoutAnalyzer(unittest.TestCase):
             shutil.rmtree(self.temp_dir, ignore_errors=True)
 
     def test_jules_log_collector_generation(self) -> None:
-        """Test synthetic log generation for OSSGameBench."""
+        """Test synthetic log generation for game engine CI pipelines."""
         collector = JulesLogCollector(output_dir=self.log_dir, seed=123)
         runs = collector.generate_synthetic_suite(num_runs=5)
 

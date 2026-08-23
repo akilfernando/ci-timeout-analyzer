@@ -1,6 +1,6 @@
 """
-Jules Log Collector & OSSGameBench CI Log Generator
-Simulates and fetches GitHub Actions CI build logs for open-source game engines and interactive benchmarks.
+CI Build Log Collector & Synthetic Telemetry Generator
+Simulates and parses GitHub Actions CI build logs for open-source game engine pipelines.
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ import requests
 class JulesLogCollector:
     """
     Collector and generator for continuous integration build logs representing
-    OSSGameBench benchmark repositories (Godot Engine, OpenMW, Veloren).
+    open-source game engine repositories (Godot Engine, OpenMW, Veloren).
     Supports GitHub Actions API ingestion as well as domain-accurate synthetic generation.
     """
 
@@ -275,7 +275,7 @@ class JulesLogCollector:
         lines.append(f"{ts()} ##[group]Step 5: Debug Symbol Stripping & Artifact Packaging")
         lines.append(f"{ts()} strip --strip-debug: Stripping unneeded symbols from release binaries")
         lines.append(f"{ts()} tar -zcvf: Compressing build artifacts and export templates")
-        lines.append(f"{ts()} Uploading artifact ossgamebench-binaries.tar.gz ({asset_mb + 250:.2f} MB)")
+        lines.append(f"{ts()} Uploading artifact game-engine-binaries.tar.gz ({asset_mb + 250:.2f} MB)")
         lines.append(f"{ts()} Transferring binary payload to GitHub Actions storage")
         lines.append(f"{ts()} [BINARY_IO] Packaging and artifact transfer completed in {binary_io_sec:.2f}s")
         lines.append(f"{ts()} ##[endgroup]")
